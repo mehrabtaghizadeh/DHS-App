@@ -1,11 +1,20 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
+
+
 # dependencies
 node_modules/
 .zencoder/
 .qodo/
 .zenflow/
 .vscode/
+
+text
+android/build/
+android/app/build/
+ios/build/
+*.jks
+*.keystore
 
 # Expo
 .expo/
