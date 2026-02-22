@@ -3,10 +3,10 @@ import { Modal, View,  StyleSheet } from "react-native";
 import { useForm } from "react-hook-form";
 import { Text } from "../components/ui/Text";
 import { FormInput } from "../components/ui/FormInput";
-import { api } from "../utils/api";
-import { useAsync } from "../hooks/useAsync";
-import { useRestaurantStore } from "../store/useRestaurantStore";
 import { Button } from "./ui/Button";
+import { useAsync } from "@/core/hooks/useAsync";
+import { useRestaurantStore } from "@/core/store/useRestaurantStore";
+import { api } from "@/core/utils/api";
 
 type LoginData = {
   email: string;
@@ -62,7 +62,7 @@ export function LoginModal({
             control={control}
             placeholder="Password"
             secureTextEntry
-            icon="lock"
+            icon="lock-closed"
           />
 
           {error && <Text style={styles.error}>{error}</Text>}

@@ -4,8 +4,8 @@ import { useForm } from "react-hook-form";
 import { Text } from "../components/ui/Text";
 import { FormInput } from "../components/ui/FormInput";
 import { Button } from "../components/ui/Button";
-import { useRestaurantStore } from "../store/useRestaurantStore";
 import { LoginModal } from "../components/LoginModal";
+import { useRestaurantStore } from "@/core/store/useRestaurantStore";
 
 export type StepOneData = {
   email: string;

@@ -1,7 +1,8 @@
 import { View, FlatList, StyleSheet, Text } from "react-native";
-import { useCart } from "../context/CartContext";
 import { CartItem } from "../components/ui/CartItem";
 import { Button } from "../components/ui/Button";
+import { useCart } from "@/core/context/CartContext";
+import { Ionicons } from "@expo/vector-icons";
 
 export default function CartStep({ onBack, onNext }: { onBack: () => void; onNext: () => void }) {
   const { items, updateQty, totalPrice } = useCart();

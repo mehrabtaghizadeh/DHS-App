@@ -3,6 +3,7 @@ import { View, StyleSheet, Image, TouchableOpacity } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { Text } from "./Text";
 import { QuantityControl } from "./QuantityControl";
+import Bucket from "@/core/utils/bucket";
 
 
 type Props = {
@@ -11,6 +12,7 @@ type Props = {
     productName: string;
     packName: string;
     price: number;
+    image: string;
     availability?: string;
     unitPrice?: number;
     totalWeight?: number;
@@ -32,7 +34,7 @@ export function ProductCard({
     <View style={styles.card}>
       {/* Image */}
       <Image
-        source={require("../../../assets/images/Meat.jpg")}
+        source={Bucket.url(product.image)}
         style={styles.image}
         resizeMode="cover"
       />

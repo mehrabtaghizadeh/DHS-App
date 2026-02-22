@@ -1,14 +1,14 @@
 import { FlatList, View, StyleSheet, TouchableOpacity, Modal, Pressable, Text } from "react-native";
 import { useEffect, useState } from "react";
-import { useCart } from "../context/CartContext";
 import { Input } from "../components/ui/Input";
 import { CategoryTabs } from "../components/ui/CategoryTabs";
 import { ProductCard } from "../components/ui/Card";
 import { CartBar } from "../components/ui/CartBar";
-import { useAsync } from "../hooks/useAsync";
-import { api } from "../utils/api";
 import { Ionicons } from "@expo/vector-icons";
-import { useRestaurantStore } from "../store/useRestaurantStore";
+import { useRestaurantStore } from "@/core/store/useRestaurantStore";
+import { useAsync } from "@/core/hooks/useAsync";
+import { useCart } from "@/core/context/CartContext";
+import { api } from "@/core/utils/api";
 
 export default function StepProducts({
   onNext,

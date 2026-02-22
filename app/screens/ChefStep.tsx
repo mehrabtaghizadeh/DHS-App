@@ -2,10 +2,10 @@ import { StyleSheet, Text, View, Pressable } from "react-native";
 import React, { useState, useEffect } from "react";
 import { Button } from "../components/ui/Button";
 import { Ionicons } from "@expo/vector-icons";
-import { useCart } from "../context/CartContext";
-import { useRestaurantStore } from "../store/useRestaurantStore";
-import { useAsync } from "../hooks/useAsync";
-import { api } from "../utils/api";
+import { useCart } from "@/core/context/CartContext";
+import { useRestaurantStore } from "@/core/store/useRestaurantStore";
+import { useAsync } from "@/core/hooks/useAsync";
+import { api } from "@/core/utils/api";
 
 interface Chef {
   id: string;

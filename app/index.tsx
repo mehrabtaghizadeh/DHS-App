@@ -3,11 +3,11 @@ import { View, StyleSheet, Platform } from "react-native";
 import FormStep from "./screens/FormStep";
 import StepProducts from "./screens/ProductsStep";
 import CartStep from "./screens/CartStep";
-import { CartProvider } from "./context/CartContext";
 import DeliveryDateStep from "./screens/DeliveryDateStep";
 import ChefStep from "./screens/ChefStep";
 import SuccessStep from "./screens/SuccessStep";
-import { useRestaurantStore } from "./store/useRestaurantStore";
+import { useRestaurantStore } from "@/core/store/useRestaurantStore";
+import { CartProvider } from "@/core/context/CartContext";
 
 
 export default function Index() {
