@@ -4,7 +4,7 @@
     "slug": "learn-react-native",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/icon-1024x1024.png",
     "scheme": "learnreactnative",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
